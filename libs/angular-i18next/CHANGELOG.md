@@ -1,3 +1,7 @@
+# [22.0.0](https://github.com/Romanchuk/angular-i18next/compare/v22.0.0-2...v22.0.0) (2026-11-30)
+
+
+
 # [22.0.0-2](https://github.com/Romanchuk/angular-i18next/compare/v22.0.0-1...v22.0.0-2) (2026-11-24)
 
 
